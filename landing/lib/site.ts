@@ -1,0 +1,16 @@
+export const site = {
+  name: "Colin's Fenestration",
+  shortName: "Colin's",
+  phone: "(817) 374-9221",
+  phoneHref: "tel:+18173749221",
+  email: "quotes@colinsfenestration.com",
+  emailHref: "mailto:quotes@colinsfenestration.com",
+  cityState: "Fort Worth, TX",
+  serviceAreaSummary: "Serving Fort Worth, Arlington, Mansfield, Burleson & the greater DFW Metroplex",
+  hours: "Mon–Sat • 7:00 AM – 7:00 PM",
+  yearsInBusiness: 22,
+  installsCompleted: 4200,
+  reviewCount: 638,
+  reviewAverage: 4.9,
+  warranty: "Lifetime Limited Warranty",
+} as const;
